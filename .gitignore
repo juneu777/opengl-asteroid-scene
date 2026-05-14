@@ -1,0 +1,21 @@
+.DS_Store
+*.swp
+*.swo
+
+# CMake/build output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled binaries and object files
+*.o
+*.exe
+*.out
+*.app/
+
+# IDE/editor files
+.vscode/
+.idea/
